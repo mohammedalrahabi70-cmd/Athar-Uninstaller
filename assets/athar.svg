@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="208" viewBox="0 0 1200 208" role="img" aria-label="Athar Uninstaller 0.9.0 Preview">
+ <rect width="1200" height="208" rx="22" fill="#10253b"/>
+ <g transform="translate(31 23) scale(.63)" stroke="#4CE4C0" fill="none" stroke-width="17" stroke-linecap="round">
+ <path d="M48 146V118 A80 80 0 1 1 208 118V166 M88 171V118 A40 40 0 1 1 168 118V200 M128 118V165Q128 195 109 214"/>
+ </g>
+ <path d="M205 46V162" stroke="#386075"/>
+ <g font-family="Segoe UI,DejaVu Sans,sans-serif">
+ <text x="246" y="98" fill="#f0f9ff" font-weight="bold" font-size="49" letter-spacing="-1.7">Athar Uninstaller</text>
+ <text x="247" y="149" fill="#89e9d3" font-size="23">Windows 11 x64   /   C#   ·   WPF   ·   SQLite</text>
+ <rect x="884" y="71" width="264" height="66" rx="33" fill="#173b50" stroke="#37677b"/>
+ <circle cx="923" cy="104" r="7" fill="#ffbd76"/>
+ <text x="947" y="112" font-size="22" font-weight="bold" fill="#f2f8ff">0.9.0 Preview</text>
+ </g>
+</svg>
